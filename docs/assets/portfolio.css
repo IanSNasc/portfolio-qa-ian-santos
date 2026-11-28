@@ -58,6 +58,8 @@ body.portfolio{--ink:#eef4fc;--muted:#a7b7ce;--soft:#111e31;--line:#2a3b53;--gre
 .film-cover { display:flex; container-type:inline-size; isolation:isolate; overflow:hidden; position:relative; flex-direction:column; justify-content:space-between; gap:20px; padding:clamp(20px,2.4vw,34px); min-height:255px; border:1px solid #314760; border-radius:12px; text-decoration:none; }
 .film-overview { color:#f2f5f7; background:#08172c; }
 .film-guide { color:#162e30; background:linear-gradient(125deg,#e5eddb,#c5dac9); border-color:#bed4c5; }
+.film-parcels { grid-column:1/-1; color:#f2f5f7; background:#123337; }
+.film-parcels .film-art { right:0; top:0; height:100%; width:42%; object-fit:contain; mask-image:linear-gradient(to right,transparent,#000 15%); }
 .film-cover .film-copy { width:53%; }
 .film-cover h4 { color:inherit; font-size:clamp(1.75rem,9.5cqw,3.4rem); font-weight:700; line-height:.98; letter-spacing:-.052em; margin:0; }
 .film-cover p { font-size:clamp(.88rem,3.3cqw,1.05rem); line-height:1.4; margin:12px 0 0; }

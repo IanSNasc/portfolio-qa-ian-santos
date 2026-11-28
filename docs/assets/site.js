@@ -25,11 +25,14 @@ if (filmDialog && typeof filmDialog.showModal === 'function') {
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || event.button !== 0) return;
       event.preventDefault();
       trigger = cover;
-      const captions = document.createElement('track');
-      Object.assign(captions, {kind:'captions', srclang:'pt-BR', label:'Português (Brasil)', src:cover.dataset.captions});
+      player.replaceChildren();
+      if (cover.dataset.captions) {
+        const captions = document.createElement('track');
+        Object.assign(captions, {kind:'captions', srclang:'pt-BR', label:'Português (Brasil)', src:cover.dataset.captions});
+        player.append(captions);
+      }
       filmDialog.querySelector('h2').textContent = cover.dataset.title;
       player.setAttribute('aria-label', cover.dataset.title);
-      player.replaceChildren(captions);
       player.src = cover.href;
       filmDialog.showModal();
       player.play().catch(() => { /* The native play control remains available. */ });
