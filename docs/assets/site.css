@@ -8,3 +8,21 @@
 
 /* Capturas reais dos projetos; a apresentação preserva o visual original. */
 .real-hero-screen{display:block;overflow:hidden;border:1px solid #40516b;border-radius:14px;background:#07101e;box-shadow:0 25px 60px #0004}.real-hero-screen img{display:block;width:100%;height:auto}.real-showcase{padding-top:0}.real-showcase .showcase-caption{font-size:.75rem;flex-wrap:wrap}.real-showcase .showcase-bottom{font-size:.75rem;flex-wrap:wrap;line-height:1.7}.real-showcase .showcase-bottom a{font-size:.875rem}.real-showcase .stack-strip{margin-top:30px}.real-feature-preview{background:#e8eef4;padding:26px;display:flex;flex-direction:column;justify-content:center;gap:22px}.real-feature-preview>a{display:block;overflow:hidden;border-radius:10px;border:1px solid #bbc9da;background:#07101e}.real-feature-preview img{display:block;width:100%;height:auto}.real-feature-preview strong{font-size:1rem}.real-feature-preview p{font-size:.875rem;color:var(--muted);margin:8px 0}.real-feature-preview .text-button{padding-top:2px}.real-project-art{display:block;padding:0;background:#0c1729;text-decoration:none;height:275px}.real-project-art>img{width:100%;height:100%;display:block;object-fit:cover;object-position:center top}.capture-label{position:absolute;bottom:12px;left:14px;right:14px;background:#101b2df0;color:white;padding:7px 10px;border-radius:5px;font:700 .75rem/1.5 Consolas,monospace;letter-spacing:.04em}.klipper-original{background:#e6edf6}.klipper-original>img{object-fit:contain;object-position:center top}.case-screen{margin:24px 0}.case-screen>a{display:block}.case-screen img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;display:block}.case-screen figcaption{font-size:.75rem;color:var(--muted);line-height:1.65;margin-top:8px}.mobile-shot-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.mobile-shot-grid .case-screen{margin-top:12px}#case-dialog{max-width:1000px}@media(max-width:760px){.real-project-art{height:240px}.real-feature-preview{padding:22px}.real-showcase .showcase-bottom{flex-direction:column;align-items:start}.mobile-shot-grid{grid-template-columns:1fr}.mobile-shot-grid .case-screen{max-width:340px;margin-inline:auto}}
+
+@media screen and (max-width: 760px) {
+  body:has(> .cv) { background: #fff; }
+  body > .cv {
+    margin: 0 auto;
+    padding: 1.5rem clamp(1rem, 5vw, 2rem) 2.5rem;
+    border: 0;
+    border-radius: 0;
+  }
+  body > .cv p, body > .cv li { font-size: 1rem; line-height: 1.6; }
+  body > .cv .meta { font-size: .9375rem; overflow-wrap: anywhere; }
+  body > .cv-nav {
+    margin: 0;
+    padding: .75rem clamp(1rem, 5vw, 2rem);
+    border-bottom: 1px solid var(--line);
+  }
+  .cv-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+}

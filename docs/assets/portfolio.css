@@ -89,7 +89,11 @@ body.portfolio{--ink:#eef4fc;--muted:#a7b7ce;--soft:#111e31;--line:#2a3b53;--gre
 @media(max-width:760px) { .condo-films {grid-template-columns:1fr;} .condo-intro {flex-wrap:wrap;gap:14px;} .film-cover {min-height:228px;} }
 @media(max-width:380px) { .film-cover {padding:16px;} .film-cover .film-copy {width:59%;} }
 
+.portfolio .cv-web-link { display: none; }
+
 @media screen and (max-width: 760px) {
+  .portfolio .cv-pdf-link { display: none; }
+  .portfolio .cv-web-link { display: inline-flex; }
   html:has(body.portfolio) { scroll-padding-top: 3.5rem; }
 
   /* A marca sai da tela ao rolar; os atalhos de seção continuam visíveis. */
