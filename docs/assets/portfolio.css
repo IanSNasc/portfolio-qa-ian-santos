@@ -199,3 +199,15 @@ body.portfolio{--ink:#eef4fc;--muted:#a7b7ce;--soft:#111e31;--line:#2a3b53;--gre
   .workbench-story > p:not(.panel-kicker) { margin-bottom: .8rem; }
   .workbench-story > .text-link { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Let text and controls determine card height on intermediate screens. */
+@media screen and (min-width: 761px) and (max-width: 960px) {
+  .project-feature, .workbench-panel, .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .condo-intro { flex-wrap: wrap; gap: 1rem; }
+  .condo-films { grid-template-columns: minmax(0, 1fr); }
+  .film-cover { min-height: 14rem; }
+}
+@media screen and (max-width: 760px) {
+  .condo-films .film-art { object-fit: contain; }
+  .portfolio .workbench-tabs button { line-height: 1.4; overflow-wrap: anywhere; }
+}

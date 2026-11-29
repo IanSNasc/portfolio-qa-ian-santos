@@ -38,3 +38,19 @@
 .pickup-evidence { padding-top: 0; }
 .evidence-section .case-test-details { max-width: 54rem; }
 #documentos-profissional, #retirada-encomendas { scroll-margin-top: 6rem; }
+
+/* Give prose inside every disclosure the same inset as its heading. */
+.case-test-details > p,
+.case-test-details > .scope-details { margin-inline: clamp(1rem, 3vw, 1.5rem); }
+.case-test-details > p:last-child { margin-bottom: 1.25rem; }
+.case-test-details > summary { line-height: 1.5; overflow-wrap: anywhere; }
+.case-table :is(th, td) { overflow-wrap: anywhere; }
+.case-table td:last-child { white-space: normal; }
+.case-table caption { line-height: 1.5; }
+
+@media screen and (min-width: 761px) and (max-width: 960px) {
+  .context-grid, .case-outcome-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .decision-heading { display: grid; gap: 1rem; }
+  .decision-heading > p { max-width: 68ch; }
+  .privacy-grid, .implementation-grid { grid-template-columns: 1fr; gap: 1rem; }
+}
