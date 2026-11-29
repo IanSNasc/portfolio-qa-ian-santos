@@ -24,6 +24,8 @@ O [estudo de caso navegável](../../docs/casos/condosphere/) apresenta contexto,
 
 ## Testes e estado atual
 
+Em 29/11/2026, o fluxo de retirada de encomendas chegou à branch principal com cobertura para seleção do morador, registro do operador e horário. A execução local do commit `ab80dae` aprovou 14 testes Playwright da demo de gestão e das telas de portaria (sete por perfil de tela) e sete testes de banco com Vitest/PGlite. O recorte inclui isolamento por unidade e rollback em caso de falha na gravação do histórico. [Ver estudo de caso](../../docs/casos/condosphere/#retirada-encomendas).
+
 Em 27/11/2026, a base `303c81c` com correções locais passou em **856/856 testes do Vitest** (106 arquivos) e **124/124 testes do Playwright** em perfis de desktop e celular. No painel do profissional, passaram os **15/15 cenários** de documentos, incluindo a carga inicial do cadastro.
 
 O [registro anterior, de 25/11](../../evidencias/validacoes-2026-11-25.md), documenta 790 aprovações em 837 testes do Vitest e 14 em 15 no recorte de documentos. As execuções têm conjuntos de testes de tamanhos diferentes.
